@@ -1,0 +1,35 @@
+.container {
+  padding: 48rpx 32rpx;
+}
+
+.title {
+  font-size: 40rpx;
+  font-weight: 600;
+  color: #222;
+  margin-bottom: 40rpx;
+}
+
+.scan-btn {
+  margin-bottom: 40rpx;
+}
+
+.result-card {
+  background: #fff;
+  border-radius: 16rpx;
+  padding: 28rpx;
+  box-shadow: 0 8rpx 20rpx rgba(0, 0, 0, 0.06);
+}
+
+.result-title {
+  font-size: 28rpx;
+  font-weight: 600;
+  margin-bottom: 16rpx;
+  color: #333;
+}
+
+.result-content {
+  font-size: 26rpx;
+  line-height: 1.6;
+  color: #666;
+  word-break: break-all;
+}
