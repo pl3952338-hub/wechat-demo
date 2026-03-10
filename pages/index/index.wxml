@@ -1,0 +1,12 @@
+<view class="container">
+  <view class="title">微信扫码示例</view>
+
+  <button class="scan-btn" type="primary" bindtap="handleScan">
+    扫码
+  </button>
+
+  <view class="result-card">
+    <view class="result-title">扫码结果</view>
+    <text class="result-content">{{scanResult || '暂无结果，点击上方按钮开始扫码'}}</text>
+  </view>
+</view>
